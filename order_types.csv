@@ -1,0 +1,6 @@
+﻿Order Type,Enabled,Customer Details Required,Required Customer Fields,Extra Fields / Notes
+Dine In,Yes,No,,Select dining table; customer profile optional
+Take Away,Yes,Yes,Customer Name; Mobile Number,Pickup/collection note optional
+Pickup,Yes,Yes,Customer Name; Mobile Number,Pickup/collection note optional
+Delivery,Yes,Yes,Customer Name; Mobile Number; Delivery Address,Delivery instructions; delivery fee if applicable
+PickMe,Yes,Yes,Customer Name; Mobile Number; Delivery Address / PickMe order reference,PickMe order ID/reference; aggregator payment method
