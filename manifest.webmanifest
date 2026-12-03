@@ -1,9 +1,0 @@
-{
-  "name": "The Stage Cafe & Cake Bar POS",
-  "short_name": "Stage POS",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#f2eee9",
-  "theme_color": "#241713",
-  "description": "Restaurant POS starter for The Stage Cafe & Cake Bar"
-}
